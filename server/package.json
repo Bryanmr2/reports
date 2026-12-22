@@ -6,7 +6,7 @@
   "scripts": {
     "dev": "node app.js",
     "start": "node app.js",
-    "build": "npm build"
+    "build": "echo sin build"
   },
   "dependencies": {
     "@supabase/supabase-js": "^2.43.4",
