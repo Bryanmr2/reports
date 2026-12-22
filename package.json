@@ -12,6 +12,9 @@
     "devDependencies": {
       "concurrently": "^7.6.0",
       "serve": "^14.2.0"
+    },
+    "resolutions": {
+      "mysql2": "^3.27.0"
     }
   }
   
